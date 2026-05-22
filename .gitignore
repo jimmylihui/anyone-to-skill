@@ -2,5 +2,35 @@ __pycache__/
 *.pyc
 *.pyo
 .env
+.env.*
 output/
 *.skill
+
+# Local data/artifacts
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.pdf
+*.jsonl
+*.parquet
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.log
+
+# Model and experiment outputs
+wandb/
+runs/
+checkpoints/
+outputs/
+*_lora*/
+*_checkpoint*/
+
+# Secrets / local key files
+*key*.py
+*keys*.py
+*secret*
